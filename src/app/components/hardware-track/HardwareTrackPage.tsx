@@ -125,8 +125,8 @@ const LOAN_ENDS = [
     day: 'SUN · OCT 4',
     title: 'DROP-OFF',
     time: '11:00 AM',
-    where: 'Reitz Room 2345',
-    requirement: 'Your final code is submitted to GitHub and Devpost, and the FPGA is handed to the judges.',
+    where: 'Front desk of the ballroom',
+    requirement: 'Your final code is submitted to GitHub and Devpost. Check out with an IoT staff member to clear your name.',
   },
 ];
 
@@ -458,7 +458,7 @@ const FINAL_CHECKS = [
   'Final commit SHA is included in Devpost/project documentation',
   'Demo video is included, if required',
   'Devpost submission is complete before 11:00 AM EDT on October 4',
-  'Board and accessories are dropped off at Reitz Room 2345 by 11:00 AM on October 4',
+  'Board and accessories are dropped off at the front desk of the ballroom by 11:00 AM on October 4, and you check out with an IoT staff member',
 ];
 
 const CHECKLIST_KEY = 'gqh-hardware-checklist-v2';
@@ -1915,7 +1915,7 @@ export default function HardwareTrackPage({
             </p>
             <p className="hw-banner__sub">
               Changes pushed after the deadline may not be considered part of the judged submission. Once it’s in, power
-              the board down, gather every accessory and return it to Reitz Room 2345 by 11:00 AM.
+              the board down, gather every accessory and return it to the front desk of the ballroom by 11:00 AM. Check out with an IoT staff member so they can clear your name.
             </p>
           </div>
         </Reveal>

@@ -70,7 +70,7 @@ const days: ScheduleDay[] = [
       { time: '09:00 AM', title: 'Quant Puzzles Submissions Due', subtitle: 'Quantitative Puzzles & Brainteasers · Devpost closes', type: 'key' },
       { time: '11:00 AM', title: 'Devpost Submissions Due', subtitle: 'Hardware and Systematic Trading tracks', type: 'key' },
       { time: '11:00 AM', title: 'Hacking Ends', subtitle: 'Final code pushes close', type: 'key' },
-      { time: '11:00 AM', title: 'FPGA Board Return', subtitle: 'Hardware track · IoT Students Club · Reitz Room 2345', type: 'support' },
+      { time: '11:00 AM', title: 'FPGA Board Return', subtitle: 'Hardware track · IoT Students Club · Front desk of the ballroom', type: 'support' },
       { time: '12:00 PM', title: 'Lunch Served', subtitle: 'Outside Turlington Hall, until 1:00 PM', type: 'standard' },
       { time: '12:30 PM', title: 'Quant Puzzles Top 5 Announced', subtitle: 'Top 5 teams advance to the Quant Puzzles expo', type: 'key' },
       { time: '01:00 PM', title: 'Expo & Judging Begins', subtitle: 'Matthews Suite · live presentations: 5 minutes + Q&A · Quant Puzzles top 5 in Reitz Room 2365, 1:00–2:00 PM', type: 'standard' },

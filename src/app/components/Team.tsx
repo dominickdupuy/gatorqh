@@ -63,6 +63,12 @@ const team: TeamMember[] = [
     objectPosition: 'center 38%',
     zoom: 1.3,
   },
+  {
+    name: 'Tasmin Alam',
+    role: 'Marketing & Design Associate',
+    photo: tasminPhoto,
+    linkedin: 'https://www.linkedin.com/in/tasmin-alam-0790b1349/',
+  },
 ];
 
 const judges: TeamMember[] = [
@@ -143,12 +149,6 @@ const volunteers: TeamMember[] = [
     photo: sebastianPhoto,
     linkedin: 'https://www.linkedin.com/in/sebastianluscher/',
   },
-  {
-    name: 'Tasmin Alam',
-    role: 'Volunteer',
-    photo: tasminPhoto,
-    linkedin: 'https://www.linkedin.com/in/tasmin-alam-0790b1349/',
-  },
 ];
 
 const nameStyle = {
@@ -218,16 +218,15 @@ function MemberCard({ member }: { member: TeamMember }) {
   );
 }
 
-// Flex-wrap rather than grid so a partial last row stays centered; every
-// group shares the same card width.
-function MemberGrid({ members }: { members: TeamMember[] }) {
+// Flex-wrap keeps partial rows centered.
+function MemberGrid({ members, desktopWidth }: { members: TeamMember[]; desktopWidth: string }) {
   return (
     <div className="flex w-full flex-wrap justify-center gap-6">
       {members.map((member, index) => (
         <Reveal
           key={member.name}
           delay={index * 110}
-          className="w-full sm:w-[calc((100%-1.5rem)/2)] md:w-[calc((100%-3rem)/3)] lg:w-[calc((100%-6rem)/5)]"
+          className={`w-full sm:w-[calc((100%-1.5rem)/2)] md:w-[calc((100%-3rem)/3)] ${desktopWidth}`}
         >
           <MemberCard member={member} />
         </Reveal>
@@ -279,7 +278,7 @@ export function Team() {
           }}
         />
 
-        <MemberGrid members={team} />
+        <MemberGrid members={team} desktopWidth="xl:w-[calc((100%-7.5rem)/6)]" />
 
         <Reveal className="mb-8 mt-16 text-center md:mt-20">
           <h3 className="text-white text-center" style={subheadingStyle}>
@@ -287,7 +286,7 @@ export function Team() {
           </h3>
         </Reveal>
 
-        <MemberGrid members={volunteers} />
+        <MemberGrid members={volunteers} desktopWidth="xl:w-[calc((100%-7.5rem)/6)]" />
 
         <Reveal className="mb-8 mt-16 text-center md:mt-20">
           <h3 className="text-white text-center" style={subheadingStyle}>
@@ -295,7 +294,7 @@ export function Team() {
           </h3>
         </Reveal>
 
-        <MemberGrid members={judges} />
+        <MemberGrid members={judges} desktopWidth="lg:w-[calc((100%-6rem)/5)]" />
       </div>
     </section>
   );
